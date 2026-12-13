@@ -152,18 +152,3 @@ if (window.matchMedia("(prefers-reduced-motion: no-preference)").matches) {
   });
   document.querySelectorAll("[data-count]").forEach((el) => counter.observe(el));
 }
-
-
-// ---------- Map: load once it is near the screen, at its final size ----------
-const mapFrame = document.querySelector("iframe[data-src]");
-if (mapFrame) {
-  const loadMap = () => { mapFrame.src = mapFrame.dataset.src; };
-  if ("IntersectionObserver" in window) {
-    const mapObserver = new IntersectionObserver((entries) => {
-      if (entries[0].isIntersecting) { loadMap(); mapObserver.disconnect(); }
-    }, { rootMargin: "300px" });
-    mapObserver.observe(mapFrame);
-  } else {
-    loadMap();
-  }
-}
