@@ -643,3 +643,64 @@ a:hover { text-decoration-thickness: 2px; }
   .reveal-on .reveal { opacity: 0; transform: translateY(16px); transition: opacity 0.6s ease, transform 0.6s ease; }
   .reveal-on .reveal.in { opacity: 1; transform: none; }
 }
+
+/* ==========================================================
+   At a glance strip
+   ========================================================== */
+.glance { border-bottom: 1px solid var(--line); }
+.glance-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 0; padding: 1.75rem 0; list-style: none; }
+.glance-list li { display: flex; flex-direction: column; gap: 0.15rem; }
+.glance-num { font-family: var(--font-display); font-size: clamp(1.75rem, 4vw, 2.75rem); font-weight: 800; line-height: 1; letter-spacing: -0.02em; }
+.glance-list span { font-size: 0.9rem; color: var(--muted); }
+
+/* ==========================================================
+   Dark mode (theme set on <html data-theme="dark">)
+   ========================================================== */
+.theme-toggle {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 90;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+.theme-toggle:hover { border-color: var(--link); }
+.theme-toggle .icon-sun { display: none; }
+html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
+html[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --ink: #E8EEEC;
+  --muted: #A3B3AF;
+  --paper: #0E1618;
+  --wash: #172326;
+  --line: #27383C;
+  --link: #5FD1C8;
+}
+html[data-theme="dark"] .hero { --ink: #1C2124; --muted: #586267; --link: #0B6F69; color: #1C2124; }
+html[data-theme="dark"] .btn-primary { color: #1C2124; background: var(--mark); border-color: var(--mark); }
+html[data-theme="dark"] .btn-primary:hover { background: #fff; border-color: #fff; }
+html[data-theme="dark"] .hero .btn-primary { color: #fff; background: #0F3D3E; border-color: #0F3D3E; }
+html[data-theme="dark"] .hero .btn-primary:hover { background: #0A2C2D; border-color: #0A2C2D; }
+html[data-theme="dark"] .btn-outline { color: var(--ink); border-color: var(--ink); }
+html[data-theme="dark"] .btn-outline:hover { color: var(--paper); background: var(--ink); }
+html[data-theme="dark"] .chips li { color: var(--ink); }
+html[data-theme="dark"] .project-tag,
+html[data-theme="dark"] .skip-link,
+html[data-theme="dark"] ::selection { color: #1C2124; }
+html[data-theme="dark"] .cert-list { border-left-color: var(--link); }
+html[data-theme="dark"] .cert-list > div::before { border-color: var(--link); }
+html[data-theme="dark"] .project-shot::before { background-color: var(--wash); }
+html[data-theme="dark"] .site-header { background: #0B2B2C; }
+html[data-theme="dark"] .nav-menu { background: #0B2B2C; }
