@@ -97,3 +97,23 @@ if (copyBtn) {
     }
   });
 }
+
+
+// ---------- Scroll reveal ----------
+if (window.matchMedia("(prefers-reduced-motion: no-preference)").matches) {
+  document.documentElement.classList.add("reveal-on");
+  const reveal = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add("in");
+        reveal.unobserve(entry.target);
+      });
+    },
+    { threshold: 0.05 }
+  );
+  document.querySelectorAll(".section .container").forEach((el) => {
+    el.classList.add("reveal");
+    reveal.observe(el);
+  });
+}
