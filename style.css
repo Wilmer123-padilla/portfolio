@@ -765,3 +765,18 @@ html[data-theme="dark"] .nav-menu { background: #0B2B2C; }
 @media (max-width: 760px) {
   .contact-list li:first-child .contact-link { font-size: clamp(0.95rem, 4.4vw, 1.4rem); overflow-wrap: break-word; }
 }
+
+/* ==========================================================
+   Career interests + Experience
+   ========================================================== */
+.hero-interests { margin: 1.5rem 0 0; }
+.interests-label { margin: 0 0 0.5rem; font-size: 0.95rem; font-weight: 600; }
+.hero-interests .hero-chips { margin-bottom: 0; }
+
+.exp { padding: 1.5rem 0; border-top: 1px solid var(--line); }
+.exp:last-child { border-bottom: 1px solid var(--line); }
+.exp h3 { margin-bottom: 0.25rem; }
+.exp-meta { margin: 0 0 0.75rem; font-size: 0.95rem; color: var(--muted); }
+.exp-sub { margin: 0 0 0.4rem; font-weight: 600; }
+.exp-list { max-width: 40rem; margin: 0; padding-left: 1.1rem; color: var(--muted); }
+.exp-list li { margin-bottom: 0.3rem; }
