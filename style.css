@@ -704,3 +704,13 @@ html[data-theme="dark"] .cert-list > div::before { border-color: var(--link); }
 html[data-theme="dark"] .project-shot::before { background-color: var(--wash); }
 html[data-theme="dark"] .site-header { background: #0B2B2C; }
 html[data-theme="dark"] .nav-menu { background: #0B2B2C; }
+
+/* Print: clean single-column page */
+@media print {
+  body { padding-left: 0; }
+  .site-header, .theme-toggle, .skip-link, .edu-map, .hero-actions { display: none !important; }
+  .hero { background: none; min-height: 0; padding: 1rem 0; }
+  .reveal-on .reveal { opacity: 1 !important; transform: none !important; }
+  .section { padding: 1.25rem 0; break-inside: avoid; }
+  a { color: inherit; }
+}
