@@ -771,3 +771,7 @@ html[data-theme="dark"] .nav-menu { background: #0B2B2C; }
 @media (max-width: 760px) {
   .contact-list li:first-child .contact-link { font-size: clamp(0.95rem, 4.4vw, 1.4rem); overflow-wrap: break-word; }
 }
+
+/* Map: fixed height so the embed always renders at its final size */
+.edu-map iframe { aspect-ratio: auto; height: 300px; }
+@media (max-width: 760px) { .edu-map iframe { aspect-ratio: auto; height: 260px; } }
