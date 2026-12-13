@@ -766,18 +766,7 @@ html[data-theme="dark"] .nav-menu { background: #0B2B2C; }
   .contact-list li:first-child .contact-link { font-size: clamp(0.95rem, 4.4vw, 1.4rem); overflow-wrap: break-word; }
 }
 
-/* ==========================================================
-   Career interests + Experience
-   ========================================================== */
-.hero-interests { max-width: 34rem; margin: 2rem 0 0; padding-top: 1.1rem; border-top: 1px solid rgba(15, 61, 62, 0.25); }
-.interests-label { margin: 0 0 0.6rem; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--teal); }
-.hero-interests .hero-chips { gap: 0.5rem; margin-bottom: 0; }
-.hero-interests .hero-chips li { padding: 0.35rem 0.9rem; font-size: 0.9rem; color: var(--teal); background: #fff; border: 1.5px solid var(--teal); }
 
-.exp { padding: 1.5rem 0; border-top: 1px solid var(--line); }
-.exp:last-child { border-bottom: 1px solid var(--line); }
-.exp h3 { margin-bottom: 0.25rem; }
-.exp-meta { margin: 0 0 0.75rem; font-size: 0.95rem; color: var(--muted); }
-.exp-sub { margin: 0 0 0.4rem; font-weight: 600; }
-.exp-list { max-width: 40rem; margin: 0; padding-left: 1.1rem; color: var(--muted); }
-.exp-list li { margin-bottom: 0.3rem; }
+.case-study .feature-list { margin: 0; padding-left: 1.1rem; }
+.case-study .feature-list li { margin-bottom: 0.4rem; }
+.case-study .feature-list strong { color: var(--ink); }
