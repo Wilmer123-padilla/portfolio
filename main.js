@@ -117,3 +117,38 @@ if (window.matchMedia("(prefers-reduced-motion: no-preference)").matches) {
     reveal.observe(el);
   });
 }
+
+
+// ---------- Theme toggle ----------
+const themeBtn = document.getElementById("theme-toggle");
+function applyTheme(theme) {
+  document.documentElement.dataset.theme = theme;
+  themeBtn.setAttribute("aria-pressed", String(theme === "dark"));
+  themeBtn.setAttribute("aria-label", theme === "dark" ? "Switch to light mode" : "Switch to dark mode");
+}
+applyTheme(document.documentElement.dataset.theme === "dark" ? "dark" : "light");
+themeBtn.addEventListener("click", () => {
+  const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+  applyTheme(next);
+  try { localStorage.setItem("theme", next); } catch {}
+});
+
+// ---------- Count-up numbers ----------
+if (window.matchMedia("(prefers-reduced-motion: no-preference)").matches) {
+  const counter = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      const el = entry.target;
+      const end = Number(el.dataset.count);
+      const start = performance.now();
+      const tick = (now) => {
+        const t = Math.min((now - start) / 900, 1);
+        el.textContent = String(Math.round(end * (1 - Math.pow(1 - t, 3))));
+        if (t < 1) requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+      counter.unobserve(el);
+    });
+  });
+  document.querySelectorAll("[data-count]").forEach((el) => counter.observe(el));
+}
