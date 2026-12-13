@@ -601,3 +601,45 @@ a:hover { text-decoration-thickness: 2px; }
 @media (min-width: 901px) {
   .brand { display: none; }
 }
+
+/* ==========================================================
+   Polish: hero pattern, skill icons, timeline, reveal, link arrows
+   ========================================================== */
+.hero {
+  background-color: var(--mark);
+  background-image: radial-gradient(rgba(15, 61, 62, 0.16) 1.5px, transparent 1.6px);
+  background-size: 24px 24px;
+}
+
+.skill-list dt { display: flex; align-items: center; gap: 0.6rem; }
+.skill-icon { width: 20px; height: 20px; color: var(--link); }
+
+.cert-list { padding-left: 1.5rem; border-left: 2px solid var(--teal); }
+.cert-list > div { position: relative; border: 0; }
+.cert-list > div:last-child { border: 0; }
+.cert-list > div::before {
+  content: "";
+  position: absolute;
+  left: calc(-1.5rem - 7px);
+  top: 1.3rem;
+  width: 12px;
+  height: 12px;
+  background: var(--mark);
+  border: 2px solid var(--teal);
+  border-radius: 50%;
+}
+
+.project-links a[target]::after,
+.badge-link[target]::after { content: "\2197"; display: inline-block; margin-left: 0.25em; }
+.project:hover h3 { color: var(--link); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .project h3 { transition: color 0.2s ease; }
+  .project-links a[target]::after,
+  .badge-link[target]::after { transition: transform 0.2s ease; }
+  .project-links a:hover::after,
+  .badge-link:hover::after { transform: translate(2px, -2px); }
+
+  .reveal-on .reveal { opacity: 0; transform: translateY(16px); transition: opacity 0.6s ease, transform 0.6s ease; }
+  .reveal-on .reveal.in { opacity: 1; transform: none; }
+}
