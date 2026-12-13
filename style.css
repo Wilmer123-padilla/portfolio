@@ -714,3 +714,60 @@ html[data-theme="dark"] .nav-menu { background: #0B2B2C; }
   .section { padding: 1.25rem 0; break-inside: avoid; }
   a { color: inherit; }
 }
+
+/* ==========================================================
+   Mobile refinements (phones and small tablets)
+   ========================================================== */
+@media (max-width: 900px) {
+  /* Theme button joins the top bar instead of floating over the text */
+  .theme-toggle {
+    top: 10px;
+    right: calc(1.25rem + 40px + 0.5rem);
+    bottom: auto;
+    z-index: 110;
+    width: 40px;
+    height: 40px;
+    color: #fff;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: var(--radius);
+    box-shadow: none;
+  }
+  .theme-toggle:hover { border-color: #fff; }
+}
+
+@media (max-width: 760px) {
+  .hero { padding: 2rem 0 2.5rem; }
+  .hero-photo { max-width: 150px; }
+  .hero-actions .btn { flex: 1 1 9rem; text-align: center; }
+  .hero-status { margin-top: 1.25rem; }
+
+  .glance-list { gap: 0.75rem; padding: 1.25rem 0; }
+  .glance-list span { font-size: 0.8rem; line-height: 1.3; }
+
+  .section h2 { font-size: 1.5rem; margin-bottom: 1.25rem; }
+  .project h3, .project-featured h3 { font-size: 1.5rem; }
+  .project-links { gap: 0.5rem 1.5rem; }
+  .project-links .btn { padding: 0.5rem 0; }
+
+  .cert-badge img { width: 48px; height: 48px; }
+  .cert-list dd { align-items: flex-start; gap: 0.75rem; }
+  .badge-link { display: inline-block; margin: 0.15rem 0 0 0; padding: 0.25rem 0; }
+  .cert-name { display: block; }
+
+  .contact-list li:first-child .contact-link { font-size: clamp(1.05rem, 5.2vw, 1.5rem); }
+  .contact-list li:first-child .icon { width: 22px; height: 22px; }
+  .btn-copy { min-height: 40px; padding: 0.4rem 1rem; }
+
+  .edu-map iframe { aspect-ratio: 16 / 11; }
+  .site-footer p { flex-direction: column; gap: 0.25rem; }
+}
+
+@media (max-width: 380px) {
+  .glance-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hero-actions .btn { flex-basis: 100%; }
+}
+
+@media (max-width: 760px) {
+  .contact-list li:first-child .contact-link { font-size: clamp(0.95rem, 4.4vw, 1.4rem); overflow-wrap: break-word; }
+}
