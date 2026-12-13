@@ -777,3 +777,7 @@ html[data-theme="dark"] .nav-menu { background: #0B2B2C; }
 .hero-interest .chips li { font-size: 0.8rem; letter-spacing: 0.04em; text-transform: uppercase; }
 .hero-interest .hero-chips { margin: 0; }
 .hero-role { text-wrap: balance; }
+
+/* Two-item glance strip */
+.glance-list { grid-template-columns: repeat(2, minmax(0, 14rem)); gap: 1rem 3rem; }
+@media (max-width: 380px) { .glance-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; } }
