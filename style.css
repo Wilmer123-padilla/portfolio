@@ -770,3 +770,10 @@ html[data-theme="dark"] .nav-menu { background: #0B2B2C; }
 .case-study .feature-list { margin: 0; padding-left: 1.1rem; }
 .case-study .feature-list li { margin-bottom: 0.4rem; }
 .case-study .feature-list strong { color: var(--ink); }
+
+/* Hero: career interest */
+.hero-interest { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.75rem; margin: 1.5rem 0 0; }
+.interest-label { font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; }
+.hero-interest .chips li { font-size: 0.8rem; letter-spacing: 0.04em; text-transform: uppercase; }
+.hero-interest .hero-chips { margin: 0; }
+.hero-role { text-wrap: balance; }
