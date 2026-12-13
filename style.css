@@ -596,3 +596,8 @@ a:hover { text-decoration-thickness: 2px; }
   .hero-grid { grid-template-columns: minmax(0, 1fr) 340px; align-items: center; gap: 4rem; }
   .hero-photo { box-shadow: 14px 14px 0 var(--teal); }
 }
+
+/* Desktop: the name is already in the hero, so the sidebar shows only navigation */
+@media (min-width: 901px) {
+  .brand { display: none; }
+}
