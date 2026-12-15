@@ -5,23 +5,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Wilmer Padilla Mendoza | Aspiring IT Professional</title>
 <meta name="description" content="Portfolio of Wilmer Padilla Mendoza, a BS Information Systems student and aspiring IT professional: skills, projects, education, and contact details.">
-<meta name="theme-color" content="#0b1020">
-<script>try{document.documentElement.dataset.theme=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark")}catch(e){document.documentElement.dataset.theme="dark"}document.documentElement.classList.add("js")</script>
+<meta name="theme-color" content="#1f4fd8">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){document.documentElement.dataset.theme="light"}document.documentElement.classList.add("js")</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Wilmer Padilla Mendoza","jobTitle":"Aspiring IT Professional","description":"BS Information Systems student seeking IT support, network support, and web development internships.","alumniOf":"City College of Angeles","knowsAbout":["HTML","CSS","JavaScript","PHP","MySQL","Python","Networking","Cybersecurity"]}</script>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b1020'/%3E%3Cpath d='M12 10l-6 6 6 6M20 10l6 6-6 6' fill='none' stroke='%232ee6a6' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f4fd8'/%3E%3Cpath d='M12 10l-6 6 6 6M20 10l6 6-6 6' fill='none' stroke='%23ffffff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div class="pg" id="pg" aria-hidden="true"></div>
 <div class="app">
 
 <aside class="side" id="home" aria-label="Profile">
   <div class="top">
     <div class="me"><div><img src="profile.jpg" alt="Portrait of Wilmer Padilla Mendoza" width="480" height="640" data-optional></div></div>
-    <button class="tg" id="tg" type="button" aria-label="Switch to light mode">Light</button>
+    <button class="tg" id="tg" type="button" aria-label="Switch to dark mode">Dark</button>
   </div>
-  <h1 aria-label="Wilmer Padilla Mendoza"><span class="w"><span style="--i:0">Wilmer</span></span> <span class="w"><span style="--i:1">Padilla</span></span> <span class="w"><span class="g" style="--i:2">Mendoza</span></span></h1>
+  <h1>Wilmer Padilla Mendoza</h1>
   <p class="role">BS Information Systems student&nbsp;| Aspiring IT Professional</p>
   <p class="intro">Knowledgeable in IT support, networking, and web development, with academic project experience and hands-on laboratory activities.</p>
   <p class="lab"><span class="dot" aria-hidden="true"></span>Career interest</p>
@@ -30,30 +31,48 @@
 </aside>
 
 <main>
+<div class="banner r">
+  <div class="glow" aria-hidden="true"></div>
+  <span class="live"><i aria-hidden="true"></i>Open for internships</span>
+  <p class="hl">Ready to start my career in <span class="rot" id="rot">IT Support</span></p>
+  <p class="mut sm">Academic projects, Cisco training, and a live capstone system.</p>
+  <div class="btns"><a class="btn" href="#projects">See my work</a><a class="btn alt" href="#contact">Get in touch</a></div>
+  <div class="mq" aria-hidden="true"><div class="mq-t"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span><span>PHP</span><span>MySQL</span><span>Python</span><span>Networking</span><span>Cybersecurity</span><span>Cisco Packet Tracer</span><span>Figma</span><span>UI/UX</span></div></div>
+</div>
+
 <section id="about">
-  <h2 class="r"><small>About</small>About me</h2>
+  <h2 class="r">About</h2>
   <div class="grid bento">
     <div class="card s2 r"><p>I enjoy exploring different areas of technology and applying what I learn through academic projects and practical activities.</p><p>I value continuous learning and look forward to gaining industry experience, improving my technical abilities, and contributing to a professional team.</p></div>
-    <div class="card stat r" style="--d:1"><strong data-count="6">6</strong><span>Cisco badges earned</span></div>
-    <div class="card stat r" style="--d:2"><strong data-count="3">3</strong><span>Projects built</span></div>
-    <div class="card s4 r" style="--d:3"><span class="k">Currently</span><p class="mut">Expanding my knowledge of networking, cybersecurity, Python, and web development through coursework, hands-on practice, and personal projects.</p></div>
+    <div class="card stat r"><strong data-count="6">6</strong><span>Cisco badges earned</span></div>
+    <div class="card stat r"><strong data-count="3">3</strong><span>Projects built</span></div>
+    <div class="card s4 r"><span class="k">Currently</span><p class="mut">Expanding my knowledge of networking, cybersecurity, Python, and web development through coursework, hands-on practice, and personal projects.</p></div>
   </div>
 </section>
 
 <section id="skills">
-  <h2 class="r"><small>Skills</small>What I work with</h2>
-  <div class="grid sk">
-    <div class="card r"><span class="ico">&lt;/&gt;</span><h3>Front-end</h3><ul class="chips"><li style="--c:0">HTML</li><li style="--c:1">CSS</li><li style="--c:2">JavaScript</li><li style="--c:3">Bootstrap</li></ul></div>
-    <div class="card r" style="--d:1"><span class="ico">DB</span><h3>Back-end and database</h3><ul class="chips"><li style="--c:0">PHP</li><li style="--c:1">MySQL</li></ul></div>
-    <div class="card r" style="--d:2"><span class="ico">&gt;_</span><h3>Programming</h3><ul class="chips"><li style="--c:0">Python</li><li style="--c:1">Object-oriented programming</li></ul></div>
-    <div class="card r"><span class="ico">NET</span><h3>Networking</h3><ul class="chips"><li style="--c:0">IP addressing</li><li style="--c:1">Routing and switching</li><li style="--c:2">Cisco Packet Tracer</li></ul></div>
-    <div class="card r" style="--d:1"><span class="ico">SEC</span><h3>Cybersecurity</h3><ul class="chips"><li style="--c:0">Firewalls</li><li style="--c:1">Cryptography</li><li style="--c:2">Vulnerability assessment</li><li style="--c:3">Incident response planning</li></ul></div>
-    <div class="card r" style="--d:2"><span class="ico">KIT</span><h3>Tools and other</h3><ul class="chips"><li style="--c:0">Visual Studio Code</li><li style="--c:1">XAMPP</li><li style="--c:2">Figma</li><li style="--c:3">UI/UX</li><li style="--c:4">Testing and debugging</li></ul></div>
+  <h2 class="r">Skills</h2>
+  <div class="show" id="show" role="region" aria-roledescription="carousel" aria-label="Skills slideshow">
+    <div class="vp"><div class="trk">
+    <article class="slide"><div><h3>Front-end</h3><p class="mut">Responsive, easy-to-use interfaces.</p></div><ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Bootstrap</li></ul></article>
+    <article class="slide"><div><h3>Back-end and database</h3><p class="mut">Server logic and data storage.</p></div><ul class="chips"><li>PHP</li><li>MySQL</li></ul></article>
+    <article class="slide"><div><h3>Programming</h3><p class="mut">Clean, structured code.</p></div><ul class="chips"><li>Python</li><li>Object-oriented programming</li></ul></article>
+    <article class="slide"><div><h3>Networking</h3><p class="mut">Addressing, routing, and switching labs.</p></div><ul class="chips"><li>IP addressing</li><li>Routing and switching</li><li>Cisco Packet Tracer</li></ul></article>
+    <article class="slide"><div><h3>Cybersecurity</h3><p class="mut">Protecting networks and planning for incidents.</p></div><ul class="chips"><li>Firewalls</li><li>Cryptography</li><li>Vulnerability assessment</li><li>Incident response planning</li></ul></article>
+    <article class="slide"><div><h3>Tools and other</h3><p class="mut">Design, testing, and daily workflow.</p></div><ul class="chips"><li>Visual Studio Code</li><li>XAMPP</li><li>Figma</li><li>UI/UX</li><li>Testing and debugging</li></ul></article>
+    </div></div>
+    <div class="ctl">
+      <button class="ar" id="pv" type="button" aria-label="Previous slide">&#8592;</button>
+      <button class="ar" id="nx" type="button" aria-label="Next slide">&#8594;</button>
+      <div class="dots" role="group" aria-label="Choose slide"></div>
+      <button class="ar txt" id="pp" type="button" aria-label="Pause slideshow">Pause</button>
+    </div>
+    <div class="bar" aria-hidden="true"><i></i></div>
   </div>
 </section>
 
 <section id="projects">
-  <h2 class="r"><small>Projects</small>Things I’ve built</h2>
+  <h2 class="r">Projects</h2>
   <div class="pj">
     <article class="card feat r">
       <span class="tag">Featured project</span>
@@ -92,7 +111,7 @@
 </section>
 
 <section id="education">
-  <h2 class="r"><small>Education</small>Education and certifications</h2>
+  <h2 class="r">Education</h2>
   <div class="card r"><h3>Bachelor of Science in Information Systems</h3><p class="mut" style="margin:0">City College of Angeles<br>Expected graduation: June 30, 2027</p></div>
   <h3 class="r" style="margin:2rem 0 0;font-size:1.2rem">Certifications from Cisco Networking Academy</h3>
   <ul class="tl r">
@@ -106,7 +125,7 @@
 </section>
 
 <section id="contact">
-  <h2 class="r"><small>Contact</small>Get in touch</h2>
+  <h2 class="r">Contact</h2>
   <div class="card cta r">
     <a class="em" href="mailto:wilmermendoza24k@gmail.com">wilmermendoza24k@gmail.com</a>
     <div class="btns"><a class="btn" href="mailto:wilmermendoza24k@gmail.com">Email me</a><button class="btn alt" id="cp" type="button" data-v="wilmermendoza24k@gmail.com">Copy email</button></div>
